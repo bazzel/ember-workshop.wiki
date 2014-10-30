@@ -2,11 +2,11 @@
 
 This repo is a small Ember.js application that you will build during a workshop written by me and [Jeroen](https://github.com/JeroenKnoops) for our company [Kabisa](http://www.kabisa.nl).
 
-All exercises should be self-explaining, but you will learn more when you're accompanied by an more-experienced Ember.js developer as these pages do not or contain little information about the _why's_. It only describes the _how's_.
+All exercises should be self-explaining, but you will learn more when you're accompanied by a more-experienced Ember.js developer as these pages do not or contain little information about the _why's_. It only describes the _how's_.
 
 # What you will learn
 
-When you've completed all exercises you have built a fairly simple, however complete CRUD application including:
+When you've completed all exercises you have built a fairly simple, but complete CRUD application including:
 * Rendering lists and single items using front-end first approach
 * Using nested resources
 * Edit and update items
@@ -25,7 +25,7 @@ You still do the exercises in your own time, but then you might lookup some back
 
 # Before you start
 
-This application uses ember-cli and Ruby on Rails. So you need to do some preparation in order to get started:
+This application uses [Ember CLI](http://www.ember-cli.com/) and [Ruby on Rails](http://rubyonrails.org/). So you need to do some preparation in order to get started:
 
 * [Ruby](https://www.ruby-lang.org/en/) 1.9+
 * [npm](https://www.npmjs.org/)
@@ -33,6 +33,14 @@ This application uses ember-cli and Ruby on Rails. So you need to do some prepar
 * `npm install -g ember-cli`
 * `npm install -g bower`
 * Install the [Ember Inspector](https://chrome.google.com/webstore/detail/ember-inspector/bmdblncegkenkacieihfhpjfppoconhi?hl=en)
+
+# Versions
+
+Since all tools used in the workshop update heavily, we list them here provided with the version used when writing these exercises:
+* Ember 1.8.0
+* Ember Data 1.0.0-beta.11
+* Ember CLI 0.1.2
+* Ruby on Rails 4.1.6
 
 # Feedback
 
