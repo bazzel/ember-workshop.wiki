@@ -8,7 +8,7 @@ For all tags:
 * `bower install`
 * `ember server --proxy=http://localhost:3000`
 
-For tag 6.x.y and up:
+For tag 6.x.x and up:
 * `cd ember-workshop/backend`
 * `bundle install`
 * `bundle exec rake db:reset`
