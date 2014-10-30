@@ -1,6 +1,6 @@
 # Introduction
 
-This repo is a small Ember.js application that you will build during a workshop written by me and [Jeroen](https://github.com/JeroenKnoops) for our employee [Kabisa](http://www.kabisa.nl).
+This repo is a small Ember.js application that you will build during a workshop written by me and [Jeroen](https://github.com/JeroenKnoops) for our company [Kabisa](http://www.kabisa.nl).
 
 All exercises should be self-explaining, but you will learn more when you're accompanied by an more-experienced Ember.js developer as these pages do not or contain little information about the _why's_. It only describes the _how's_.
 
