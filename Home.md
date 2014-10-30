@@ -19,8 +19,8 @@ When you've completed all exercises you have built a fairly simple, but complete
 * Use server side validation
 
 # What you need to know
-We think that you should have at least web programming related skills for this workshop to be of any value. We expect that you're already familiair with some basic concepts in this field. So programming PHP, Ruby on Rails or another server-side webframework would be enough to get you started.
-At least some knowledge of JavaScript is expected, since we don't explain stuff like functions, closures, callbacks,  promises, etc. Knowledge of HTML, CSS and Scss will come in handy, but if you don't master these, don't worry.
+We think that you should have at least web programming related skills for this workshop to be of any value. We expect that you're already familiair with some basic concepts in this field. So programming **PHP**, **Ruby on Rails** or another server-side web framework would be enough to get you started.
+At least some knowledge of **JavaScript** is expected, since we don't explain stuff like functions, closures, callbacks,  promises, etc. Knowledge of **HTML**, **CSS** and **Scss** will come in handy, but if you don't master these, don't worry.
 You don't have to know Ember.js to get started with this workshop. It would be good, however, to have some knowledge of some kind of MV* framework, preferably client-side, but this is no requirement.
 
 # How long will it take
