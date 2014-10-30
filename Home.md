@@ -36,7 +36,7 @@ This application uses [Ember CLI](http://www.ember-cli.com/) and [Ruby on Rails]
 
 # Versions
 
-Since all tools used in the workshop update heavily, we list them here provided with the version used when writing these exercises:
+Since all tools used in the workshop update frequently, we list them here provided with the version used when writing these exercises:
 * Ember 1.8.0
 * Ember Data 1.0.0-beta.11
 * Ember CLI 0.1.2
