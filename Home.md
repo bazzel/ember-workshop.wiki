@@ -21,7 +21,7 @@ When you've completed all exercises you have built a fairly simple, but complete
 # How long will it take
 Well, that all depends on the questions you have during the workshop, but depending on your skills, we expect that this can be accomplished by 4-5 hrs.
 
-You still do the exercises in your own time, but then you might lookup some background information yourself. Nevertheless, we encourage everyone to read the wiki, whether you're joining some kind or workshop or not.
+You can still do the exercises in your own time, but then you might lookup some background information yourself. Nevertheless, we encourage everyone to read the wiki, whether you're joining some kind of workshop or not.
 
 # Before you start
 
