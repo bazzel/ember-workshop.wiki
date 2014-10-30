@@ -2,7 +2,7 @@ Depending on the tag you're checking out, you need to do some front-end and back
 
 For all tags:
 * `git clone https://github.com/bazzel/ember-workshop`
-* `git checkout 10.0.0`
+* `git checkout <tag>` (`git tag` for a list of available tags)
 * `cd ember-workshop/frontend`
 * `npm install`
 * `bower install`
