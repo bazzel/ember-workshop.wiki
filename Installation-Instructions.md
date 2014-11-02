@@ -2,19 +2,23 @@ Depending on the tag you're checking out, you need to do some front-end and back
 
 > If you want to commit changes yourself or want to deploy the application to [[heroku|11.0.0-Build-and-Deploy-To-Heroku]], you need to fork this repo first.
 
+Make sure you your system satisfies the [prerequisites](https://github.com/bazzel/ember-workshop#prerequisites).
+
 For all tags:
 * `git clone https://github.com/bazzel/ember-workshop`
+* `cd ember-workshop`
 * `git checkout <tag>` (`git tag` for a list of available tags)
-* `cd ember-workshop/frontend`
+* `cd frontend`
 * `npm install`
 * `bower install`
-* `ember server --proxy=http://localhost:3000`
+* `ember server`
 
 For tag 6.x.x and up:
 * `cd ember-workshop/backend`
 * `bundle install`
 * `bundle exec rake db:reset`
 * `bundle exec rails s`
+* `ember server --proxy=http://localhost:3000` (i.o. `ember server`)
 
 To test if you're application is running:
 * Visit your app at http://localhost:4200
