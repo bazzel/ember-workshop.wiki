@@ -33,6 +33,7 @@ You can still do the exercises in your own time, but then you might lookup some 
 This application uses [Ember CLI](http://www.ember-cli.com/) and [Ruby on Rails](http://rubyonrails.org/). So you need to do some preparation in order to get started:
 
 * [Ruby](https://www.ruby-lang.org/en/) 1.9+
+* [Ruby on Rails](http://rubyonrails.org)
 * [npm](https://www.npmjs.org/)
 * `npm install phantomjs -g`
 * `npm install -g ember-cli`
