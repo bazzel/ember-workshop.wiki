@@ -18,7 +18,7 @@ For tag 6.x.x and up:
 * `bundle install`
 * `bundle exec rake db:reset`
 * `bundle exec rails s`
-* `ember server --proxy=http://localhost:3000` (i.o. `ember server`)
+* To start your front end server run `ember server --proxy=http://localhost:3000` (i.o. `ember server`)
 
 To test if you're application is running:
 * Visit your app at http://localhost:4200
