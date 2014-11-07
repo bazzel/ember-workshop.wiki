@@ -1,0 +1,1 @@
+[[images/rails-ember-stack.jpg]]
